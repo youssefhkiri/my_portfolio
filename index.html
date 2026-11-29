@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youssef Hakiri | Portfolio</title>
+  <meta name="description" content="Portfolio of Youssef Hakiri, web developer and game builder.">
+
+  <!-- Google Fonts: Instrument Serif (display) and Manrope (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome icons (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Sticky navigation with theme toggle and mobile menu -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Youssef Hakiri, back to top">YH</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">My Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: personal information -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <h1 class="hero-name">Youssef<br>Hakiri</h1>
+
+          <h2 class="hero-headline">Front-end developer building fast, playful web experiences.</h2>
+
+          <p class="hero-intro">I'm a 19-year-old developer who builds clean websites and small browser games. I care about clear design, smooth interactions and code that is easy to maintain.</p>
+
+          <dl class="hero-facts">
+            <div><dt>Age</dt><dd>19</dd></div>
+            <div><dt>City</dt><dd>Tebourba, Tunisia</dd></div>
+            <div><dt>Study level</dt><dd>Baccalauréat</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:yhakiri90@gmail.com">yhakiri90@gmail.com</a></dd></div>
+          </dl>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">View My Work</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual reveal">
+          <img class="profile-photo" src="img/My image/My_image.jpg" alt="Profile photo of Youssef Hakiri" width="960" height="1280">
+        </figure>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual reveal" aria-hidden="true">YH</div>
+
+        <div class="about-content reveal">
+          <h2 class="section-title" id="about-title">About me</h2>
+          <p>I'm a self-taught front-end developer from Tebourba, Tunisia. I enjoy turning ideas into websites that are clean, fast and pleasant to use, and I build small browser games along the way. Every project teaches me something new about design, interaction and writing code that others can read and maintain.</p>
+
+          <h3>Education</h3>
+          <p>Baccalauréat, with a strong interest in computer science and web development.</p>
+
+          <h3>Interests and goals</h3>
+          <p>Game design, UI and UX, and building projects people enjoy using. My goal is to join a team as a front-end developer and keep learning every day.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Work: exactly two project cards -->
+    <section class="section section-alt" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <h2 class="section-title" id="work-title">My work</h2>
+        <p class="section-lead">A selection of projects I designed and built myself.</p>
+
+        <div class="project-grid">
+          <!-- Project 1 -->
+          <div class="reveal">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="img/Respawn/Respawn_logo.jpeg" alt="Respawn store logo" loading="lazy">
+              </div>
+              <div class="project-body">
+                <h3 class="project-name">Respawn</h3>
+                <p class="project-desc">An online store for digital games on Xbox, PC, PlayStation and Switch, with a working shopping cart and real game covers.</p>
+                <!-- Replace this href with the live URL of the Respawn store -->
+                <a class="btn btn-primary btn-small" href="https://youssefhkiri.github.io/Respawn/" target="_blank" rel="noopener noreferrer" aria-label="Live preview of Respawn (opens in a new tab)">
+                  Live Preview <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="reveal">
+            <article class="project-card">
+              <div class="project-thumb">
+                <img src="img/Guess the Picture!/Guess_the_Picture__logo.jpeg" alt="Guess the Picture quiz logo" loading="lazy">
+              </div>
+              <div class="project-body">
+                <h3 class="project-name">Guess the Picture! 🎯</h3>
+                <p class="project-desc">A picture-guessing quiz where you name the character from its image. Each round has 10 questions, a 10-second timer, three difficulty levels and local high scores.</p>
+                <!-- Replace this href with the live URL of Guess the Picture -->
+                <a class="btn btn-primary btn-small" href="https://youssefhkiri.github.io/GUESS_THE_PICTURE-/" target="_blank" rel="noopener noreferrer" aria-label="Live preview of Guess the Picture (opens in a new tab)">
+                  Live Preview <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact and footer -->
+  <footer class="site-footer" id="contact" aria-labelledby="contact-title">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="section-title" id="contact-title">Contact</h2>
+        <p class="section-lead">Have a project or an opportunity in mind? Let's talk.</p>
+
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <a href="tel:+21658943211">+216 58 943 211</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <a href="mailto:yhakiri90@gmail.com">yhakiri90@gmail.com</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <span>Tebourba, Tunisia</span>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Social media</h3>
+        <ul class="social-list">
+          <li><a href="https://www.facebook.com/youssef.hakiri" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.instagram.com/Le7kiri" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/youssef-hkiri-606567282" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+          <li><a href="https://github.com/youssefhkiri" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="container copyright">&copy; <span id="year">2026</span> Youssef Hakiri. All rights reserved.</p>
+  </footer>
+</body>
+</html>
